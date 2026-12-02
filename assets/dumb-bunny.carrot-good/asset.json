@@ -4,14 +4,14 @@
   "description": "Orange carrot with a leafy top (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
   "files": [
     {
+      "bytes": 129576,
       "path": "carrot-good.glb",
-      "sha256": "bf3ca3c8153f1f91e566965b509c3ac38cbd2a3882a0488bf7be18be43e6b4cf",
-      "bytes": 129576
+      "sha256": "bf3ca3c8153f1f91e566965b509c3ac38cbd2a3882a0488bf7be18be43e6b4cf"
     },
     {
+      "bytes": 40036,
       "path": "preview.png",
-      "sha256": "8fa0cb8668297b45c761e130ffd92c5ffe0bc1c5c844e4f578dbd9893972c1d4",
-      "bytes": 40036
+      "sha256": "8fa0cb8668297b45c761e130ffd92c5ffe0bc1c5c844e4f578dbd9893972c1d4"
     }
   ],
   "format": "glb",
@@ -19,8 +19,16 @@
   "id": "dumb-bunny.carrot-good",
   "license": "CC0-1.0",
   "licenseInfo": {
+    "commercialUse": true,
+    "evidence": [
+      "Owner sign-off by bsommers in Claude Code session 2026-12-01",
+      "Dumb Bunny model from github.com/bsommers/dumb-bunny (owner bsommers); other models procedurally generated for The Adventures of Dumb Bunny"
+    ],
+    "redistribute": true,
     "spdx": "CC0-1.0",
-    "status": "needs-review"
+    "status": "self-owned",
+    "verifiedAt": "2026-12-02",
+    "verifiedBy": "bsommers"
   },
   "model": {
     "format": "glb",
@@ -34,6 +42,7 @@
     "verts": 2902
   },
   "name": "Good carrot",
+  "preview": "preview.png",
   "provenance": {
     "source": "adventures-of-dumb-bunny tools/export-creatures.mjs"
   },
@@ -46,6 +55,5 @@
     "prop"
   ],
   "type": "model",
-  "version": "1.0.0",
-  "preview": "preview.png"
+  "version": "1.0.0"
 }

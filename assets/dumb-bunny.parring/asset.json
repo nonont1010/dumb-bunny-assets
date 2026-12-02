@@ -4,14 +4,14 @@
   "description": "Fencing ferret with mask and foil (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
   "files": [
     {
+      "bytes": 426792,
       "path": "parring.glb",
-      "sha256": "b84f6bd1baadad30756e5db0e9d5697feaa931f7c05664304d5f67a81eee35d1",
-      "bytes": 426792
+      "sha256": "b84f6bd1baadad30756e5db0e9d5697feaa931f7c05664304d5f67a81eee35d1"
     },
     {
+      "bytes": 51865,
       "path": "preview.png",
-      "sha256": "c2c8283e5e511a21d1476cdbb506e435a8f5cd82da87d8492c839faf5af26a4a",
-      "bytes": 51865
+      "sha256": "c2c8283e5e511a21d1476cdbb506e435a8f5cd82da87d8492c839faf5af26a4a"
     }
   ],
   "format": "glb",
@@ -19,8 +19,16 @@
   "id": "dumb-bunny.parring",
   "license": "CC0-1.0",
   "licenseInfo": {
+    "commercialUse": true,
+    "evidence": [
+      "Owner sign-off by bsommers in Claude Code session 2026-12-01",
+      "Dumb Bunny model from github.com/bsommers/dumb-bunny (owner bsommers); other models procedurally generated for The Adventures of Dumb Bunny"
+    ],
+    "redistribute": true,
     "spdx": "CC0-1.0",
-    "status": "needs-review"
+    "status": "self-owned",
+    "verifiedAt": "2026-12-02",
+    "verifiedBy": "bsommers"
   },
   "model": {
     "format": "glb",
@@ -34,6 +42,7 @@
     "verts": 9535
   },
   "name": "Parring",
+  "preview": "preview.png",
   "provenance": {
     "source": "adventures-of-dumb-bunny tools/export-creatures.mjs"
   },
@@ -46,6 +55,5 @@
     "pbr"
   ],
   "type": "model",
-  "version": "1.0.0",
-  "preview": "preview.png"
+  "version": "1.0.0"
 }

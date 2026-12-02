@@ -4,14 +4,14 @@
   "description": "Sickly green glowing carrot (emissive) (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
   "files": [
     {
+      "bytes": 129740,
       "path": "carrot-radioactive.glb",
-      "sha256": "176362065a13324be483422508e00792c136b2a5274590bc6ab70e40de82dd25",
-      "bytes": 129740
+      "sha256": "176362065a13324be483422508e00792c136b2a5274590bc6ab70e40de82dd25"
     },
     {
+      "bytes": 35699,
       "path": "preview.png",
-      "sha256": "36837430b4089bc6848180ca66cb92abd016c00c0b625e1f85d97d52394cce60",
-      "bytes": 35699
+      "sha256": "36837430b4089bc6848180ca66cb92abd016c00c0b625e1f85d97d52394cce60"
     }
   ],
   "format": "glb",
@@ -19,8 +19,16 @@
   "id": "dumb-bunny.carrot-radioactive",
   "license": "CC0-1.0",
   "licenseInfo": {
+    "commercialUse": true,
+    "evidence": [
+      "Owner sign-off by bsommers in Claude Code session 2026-12-01",
+      "Dumb Bunny model from github.com/bsommers/dumb-bunny (owner bsommers); other models procedurally generated for The Adventures of Dumb Bunny"
+    ],
+    "redistribute": true,
     "spdx": "CC0-1.0",
-    "status": "needs-review"
+    "status": "self-owned",
+    "verifiedAt": "2026-12-02",
+    "verifiedBy": "bsommers"
   },
   "model": {
     "format": "glb",
@@ -34,6 +42,7 @@
     "verts": 2902
   },
   "name": "Radioactive carrot",
+  "preview": "preview.png",
   "provenance": {
     "source": "adventures-of-dumb-bunny tools/export-creatures.mjs"
   },
@@ -46,6 +55,5 @@
     "prop"
   ],
   "type": "model",
-  "version": "1.0.0",
-  "preview": "preview.png"
+  "version": "1.0.0"
 }

@@ -4,14 +4,14 @@
   "description": "Metallic gold quest carrot (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
   "files": [
     {
+      "bytes": 129548,
       "path": "carrot-golden.glb",
-      "sha256": "814b51932f27245ff8cb1578be06aabd5f0a361253f85309aaebf87a386c0cb9",
-      "bytes": 129548
+      "sha256": "814b51932f27245ff8cb1578be06aabd5f0a361253f85309aaebf87a386c0cb9"
     },
     {
+      "bytes": 41171,
       "path": "preview.png",
-      "sha256": "05fc4c1da522b773218c92b75f1d3d355b5c34bde39c22827e2550c4919dee5a",
-      "bytes": 41171
+      "sha256": "05fc4c1da522b773218c92b75f1d3d355b5c34bde39c22827e2550c4919dee5a"
     }
   ],
   "format": "glb",
@@ -19,8 +19,16 @@
   "id": "dumb-bunny.carrot-golden",
   "license": "CC0-1.0",
   "licenseInfo": {
+    "commercialUse": true,
+    "evidence": [
+      "Owner sign-off by bsommers in Claude Code session 2026-12-01",
+      "Dumb Bunny model from github.com/bsommers/dumb-bunny (owner bsommers); other models procedurally generated for The Adventures of Dumb Bunny"
+    ],
+    "redistribute": true,
     "spdx": "CC0-1.0",
-    "status": "needs-review"
+    "status": "self-owned",
+    "verifiedAt": "2026-12-02",
+    "verifiedBy": "bsommers"
   },
   "model": {
     "format": "glb",
@@ -34,6 +42,7 @@
     "verts": 2902
   },
   "name": "Golden carrot",
+  "preview": "preview.png",
   "provenance": {
     "source": "adventures-of-dumb-bunny tools/export-creatures.mjs"
   },
@@ -46,6 +55,5 @@
     "prop"
   ],
   "type": "model",
-  "version": "1.0.0",
-  "preview": "preview.png"
+  "version": "1.0.0"
 }
