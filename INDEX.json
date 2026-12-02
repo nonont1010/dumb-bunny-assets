@@ -1,0 +1,202 @@
+{
+  "assets": [
+    {
+      "author": "bsommers",
+      "bytes": 170719,
+      "description": "Metallic gold quest carrot (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
+      "descriptor": "assets/dumb-bunny.carrot-golden/asset.json",
+      "format": "glb",
+      "hash": "78bfcd130aefc4872551d06d87fa3f98f2d74fffcac3c5a5e3d18f080638a1bc",
+      "id": "dumb-bunny.carrot-golden",
+      "license": "CC0-1.0",
+      "licenseStatus": "needs-review",
+      "name": "Golden carrot",
+      "preview": "assets/dumb-bunny.carrot-golden/preview.png",
+      "tags": [
+        "3d",
+        "cartoon",
+        "dumb-bunny",
+        "glb",
+        "pbr",
+        "prop"
+      ],
+      "type": "model",
+      "version": "1.0.0"
+    },
+    {
+      "author": "bsommers",
+      "bytes": 169612,
+      "description": "Orange carrot with a leafy top (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
+      "descriptor": "assets/dumb-bunny.carrot-good/asset.json",
+      "format": "glb",
+      "hash": "4634f3fecc8f871169b7baba65cbdf35cda4d937c62aeecbc68aef45ed636b4d",
+      "id": "dumb-bunny.carrot-good",
+      "license": "CC0-1.0",
+      "licenseStatus": "needs-review",
+      "name": "Good carrot",
+      "preview": "assets/dumb-bunny.carrot-good/preview.png",
+      "tags": [
+        "3d",
+        "cartoon",
+        "dumb-bunny",
+        "glb",
+        "pbr",
+        "prop"
+      ],
+      "type": "model",
+      "version": "1.0.0"
+    },
+    {
+      "author": "bsommers",
+      "bytes": 165439,
+      "description": "Sickly green glowing carrot (emissive) (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
+      "descriptor": "assets/dumb-bunny.carrot-radioactive/asset.json",
+      "format": "glb",
+      "hash": "0f0fab74cfc6e03e203cd61e5e2ff96bec551a440420e4f2d8fcba00363c492a",
+      "id": "dumb-bunny.carrot-radioactive",
+      "license": "CC0-1.0",
+      "licenseStatus": "needs-review",
+      "name": "Radioactive carrot",
+      "preview": "assets/dumb-bunny.carrot-radioactive/preview.png",
+      "tags": [
+        "3d",
+        "cartoon",
+        "dumb-bunny",
+        "glb",
+        "pbr",
+        "prop"
+      ],
+      "type": "model",
+      "version": "1.0.0"
+    },
+    {
+      "author": "bsommers",
+      "bytes": 2582156,
+      "description": "The hero: restored vintage rubber-face plush rabbit, 9 separate part meshes (arms, feet, ears, torso, hood, textured face), no rig",
+      "descriptor": "assets/dumb-bunny.dumb-bunny/asset.json",
+      "format": "glb",
+      "hash": "a0fe103d6991531f35e4486e50a97b0d14a033b24eae3cc46c39422a92d87569",
+      "id": "dumb-bunny.dumb-bunny",
+      "license": "CC0-1.0",
+      "licenseStatus": "needs-review",
+      "name": "Dumb Bunny",
+      "preview": "assets/dumb-bunny.dumb-bunny/preview.png",
+      "tags": [
+        "3d",
+        "character",
+        "dumb-bunny",
+        "glb",
+        "hero"
+      ],
+      "type": "model",
+      "version": "1.0.0"
+    },
+    {
+      "author": "bsommers",
+      "bytes": 485464,
+      "description": "Evil cartoon fox: orange fur sheen, white tail tip, amber eyes (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
+      "descriptor": "assets/dumb-bunny.fox/asset.json",
+      "format": "glb",
+      "hash": "59dd24217067a4358fada4af1b1360a759730bd698e102aff198e73441cc25af",
+      "id": "dumb-bunny.fox",
+      "license": "CC0-1.0",
+      "licenseStatus": "needs-review",
+      "name": "The Fox",
+      "preview": "assets/dumb-bunny.fox/preview.png",
+      "tags": [
+        "3d",
+        "cartoon",
+        "character",
+        "dumb-bunny",
+        "glb",
+        "pbr"
+      ],
+      "type": "model",
+      "version": "1.0.0"
+    },
+    {
+      "author": "bsommers",
+      "bytes": 597253,
+      "description": "Chubby raccoon in a hi-vis vest with a bandit mask (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
+      "descriptor": "assets/dumb-bunny.parkway-pete/asset.json",
+      "format": "glb",
+      "hash": "f24123e20f1d713e016203185b7505255b8b5118531907327b6e8e765e8ddfb4",
+      "id": "dumb-bunny.parkway-pete",
+      "license": "CC0-1.0",
+      "licenseStatus": "needs-review",
+      "name": "Parkway Pete",
+      "preview": "assets/dumb-bunny.parkway-pete/preview.png",
+      "tags": [
+        "3d",
+        "cartoon",
+        "character",
+        "dumb-bunny",
+        "glb",
+        "pbr"
+      ],
+      "type": "model",
+      "version": "1.0.0"
+    },
+    {
+      "author": "bsommers",
+      "bytes": 478657,
+      "description": "Fencing ferret with mask and foil (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
+      "descriptor": "assets/dumb-bunny.parring/asset.json",
+      "format": "glb",
+      "hash": "2ef9f3d642ca79adab33eaea7f48df1b731663050c32c806c71fad828440af48",
+      "id": "dumb-bunny.parring",
+      "license": "CC0-1.0",
+      "licenseStatus": "needs-review",
+      "name": "Parring",
+      "preview": "assets/dumb-bunny.parring/preview.png",
+      "tags": [
+        "3d",
+        "cartoon",
+        "character",
+        "dumb-bunny",
+        "glb",
+        "pbr"
+      ],
+      "type": "model",
+      "version": "1.0.0"
+    },
+    {
+      "author": "bsommers",
+      "bytes": 39269,
+      "description": "Parkway Pete's thrown traffic cone (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
+      "descriptor": "assets/dumb-bunny.traffic-cone/asset.json",
+      "format": "glb",
+      "hash": "3d910a3f24a06ea923e26a9bb84f1d45944ff2c20650a89fa7888d4dbaf1133f",
+      "id": "dumb-bunny.traffic-cone",
+      "license": "CC0-1.0",
+      "licenseStatus": "needs-review",
+      "name": "Traffic cone",
+      "preview": "assets/dumb-bunny.traffic-cone/preview.png",
+      "tags": [
+        "3d",
+        "cartoon",
+        "dumb-bunny",
+        "glb",
+        "pbr",
+        "prop"
+      ],
+      "type": "model",
+      "version": "1.0.0"
+    }
+  ],
+  "counts": {
+    "byType": {
+      "model": 8
+    },
+    "total": 8
+  },
+  "formatVersion": 1,
+  "library": {
+    "description": "The Adventures of Dumb Bunny: GLB models of Dumb Bunny, The Fox, Parkway Pete, Parring, carrots (good/radioactive/golden) and traffic cones",
+    "hash": "41f5ad836e65c847224967e3d398ad65c8b24e58fbb0d35e6df3b42f201722dd",
+    "license": "CC0-1.0",
+    "name": "dumb-bunny-assets",
+    "tags": [],
+    "version": "0.1.0"
+  }
+}

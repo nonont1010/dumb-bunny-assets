@@ -1,0 +1,51 @@
+{
+  "author": "bsommers",
+  "contentId": "29b65469f8d3b0f39dbc4b37497b93be15e329845fdd48c5bbe54cc7230af8fe",
+  "description": "Parkway Pete's thrown traffic cone (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
+  "files": [
+    {
+      "path": "preview.png",
+      "sha256": "c1ded3bca7873d2f279221c4e303f79a86c035b01d2abe03f24bb1e33dad4f2c",
+      "bytes": 28041
+    },
+    {
+      "path": "traffic-cone.glb",
+      "sha256": "a5102d72b0bced94511090c967a0b7e58dc65935d2411257cd31f6b779d037f0",
+      "bytes": 11228
+    }
+  ],
+  "format": "glb",
+  "hash": "3d910a3f24a06ea923e26a9bb84f1d45944ff2c20650a89fa7888d4dbaf1133f",
+  "id": "dumb-bunny.traffic-cone",
+  "license": "CC0-1.0",
+  "licenseInfo": {
+    "spdx": "CC0-1.0",
+    "status": "needs-review"
+  },
+  "model": {
+    "format": "glb",
+    "materials": 3,
+    "rig": {
+      "bones": 0,
+      "skinned": false,
+      "type": "none"
+    },
+    "tris": 140,
+    "verts": 224
+  },
+  "name": "Traffic cone",
+  "provenance": {
+    "source": "adventures-of-dumb-bunny tools/export-creatures.mjs"
+  },
+  "tags": [
+    "3d",
+    "cartoon",
+    "dumb-bunny",
+    "glb",
+    "pbr",
+    "prop"
+  ],
+  "type": "model",
+  "version": "1.0.0",
+  "preview": "preview.png"
+}

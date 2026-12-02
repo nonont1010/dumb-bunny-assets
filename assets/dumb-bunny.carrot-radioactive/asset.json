@@ -1,0 +1,51 @@
+{
+  "author": "bsommers",
+  "contentId": "b454539d3332aaf7472b4ba39191aecc487f5fb3c52fa614ca00a0a7c0ed3574",
+  "description": "Sickly green glowing carrot (emissive) (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
+  "files": [
+    {
+      "path": "carrot-radioactive.glb",
+      "sha256": "176362065a13324be483422508e00792c136b2a5274590bc6ab70e40de82dd25",
+      "bytes": 129740
+    },
+    {
+      "path": "preview.png",
+      "sha256": "36837430b4089bc6848180ca66cb92abd016c00c0b625e1f85d97d52394cce60",
+      "bytes": 35699
+    }
+  ],
+  "format": "glb",
+  "hash": "0f0fab74cfc6e03e203cd61e5e2ff96bec551a440420e4f2d8fcba00363c492a",
+  "id": "dumb-bunny.carrot-radioactive",
+  "license": "CC0-1.0",
+  "licenseInfo": {
+    "spdx": "CC0-1.0",
+    "status": "needs-review"
+  },
+  "model": {
+    "format": "glb",
+    "materials": 2,
+    "rig": {
+      "bones": 0,
+      "skinned": false,
+      "type": "none"
+    },
+    "tris": 4712,
+    "verts": 2902
+  },
+  "name": "Radioactive carrot",
+  "provenance": {
+    "source": "adventures-of-dumb-bunny tools/export-creatures.mjs"
+  },
+  "tags": [
+    "3d",
+    "cartoon",
+    "dumb-bunny",
+    "glb",
+    "pbr",
+    "prop"
+  ],
+  "type": "model",
+  "version": "1.0.0",
+  "preview": "preview.png"
+}

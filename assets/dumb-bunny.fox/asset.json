@@ -1,0 +1,51 @@
+{
+  "author": "bsommers",
+  "contentId": "b328d29696c4f4a7b592c2cff17864fcd6c8676c42fa23d6c93f46f21296e110",
+  "description": "Evil cartoon fox: orange fur sheen, white tail tip, amber eyes (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
+  "files": [
+    {
+      "path": "fox.glb",
+      "sha256": "3d125d57c5fc62669e20e57787e71b50592b75c777b244d3a78d1dfca67d38c0",
+      "bytes": 447552
+    },
+    {
+      "path": "preview.png",
+      "sha256": "c1c2c71fba075d757567dade9ef3db05d95dfaa7e2e8db7659084b7d7b472633",
+      "bytes": 37912
+    }
+  ],
+  "format": "glb",
+  "hash": "59dd24217067a4358fada4af1b1360a759730bd698e102aff198e73441cc25af",
+  "id": "dumb-bunny.fox",
+  "license": "CC0-1.0",
+  "licenseInfo": {
+    "spdx": "CC0-1.0",
+    "status": "needs-review"
+  },
+  "model": {
+    "format": "glb",
+    "materials": 8,
+    "rig": {
+      "bones": 0,
+      "skinned": false,
+      "type": "none"
+    },
+    "tris": 16248,
+    "verts": 10033
+  },
+  "name": "The Fox",
+  "provenance": {
+    "source": "adventures-of-dumb-bunny tools/export-creatures.mjs"
+  },
+  "tags": [
+    "3d",
+    "cartoon",
+    "character",
+    "dumb-bunny",
+    "glb",
+    "pbr"
+  ],
+  "type": "model",
+  "version": "1.0.0",
+  "preview": "preview.png"
+}

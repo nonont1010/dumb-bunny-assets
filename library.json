@@ -1,0 +1,16 @@
+{
+  "$schema": "tools/library/schemas/library.schema.json",
+  "assetTypes": [
+    "sprite",
+    "model"
+  ],
+  "authors": [
+    "bsommers"
+  ],
+  "description": "The Adventures of Dumb Bunny: GLB models of Dumb Bunny, The Fox, Parkway Pete, Parring, carrots (good/radioactive/golden) and traffic cones",
+  "formatVersion": 2,
+  "license": "CC0-1.0",
+  "name": "dumb-bunny-assets",
+  "tags": [],
+  "version": "0.1.0"
+}

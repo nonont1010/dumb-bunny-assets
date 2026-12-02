@@ -1,0 +1,50 @@
+{
+  "author": "bsommers",
+  "contentId": "e7471c8045c34ac6322e2d5ebd803638b86d51f902c979b690d0c3b4e60b95e8",
+  "description": "The hero: restored vintage rubber-face plush rabbit, 9 separate part meshes (arms, feet, ears, torso, hood, textured face), no rig",
+  "files": [
+    {
+      "path": "dumb-bunny.glb",
+      "sha256": "ebd8492adca3f57ff131f4ee4dcade8b0cc97629f0b7d757d66fac5177d42d4d",
+      "bytes": 2476876
+    },
+    {
+      "path": "preview.png",
+      "sha256": "1052b94212adb958be8137e7a17468b32bbcb22ec99ef1b94b659b3445986bdd",
+      "bytes": 105280
+    }
+  ],
+  "format": "glb",
+  "hash": "a0fe103d6991531f35e4486e50a97b0d14a033b24eae3cc46c39422a92d87569",
+  "id": "dumb-bunny.dumb-bunny",
+  "license": "CC0-1.0",
+  "licenseInfo": {
+    "spdx": "CC0-1.0",
+    "status": "needs-review"
+  },
+  "model": {
+    "format": "glb",
+    "materials": 3,
+    "rig": {
+      "bones": 0,
+      "skinned": false,
+      "type": "none"
+    },
+    "tris": 74656,
+    "verts": 37346
+  },
+  "name": "Dumb Bunny",
+  "provenance": {
+    "source": "https://github.com/bsommers/dumb-bunny output/dumb_bunny_repaired.glb"
+  },
+  "tags": [
+    "3d",
+    "character",
+    "dumb-bunny",
+    "glb",
+    "hero"
+  ],
+  "type": "model",
+  "version": "1.0.0",
+  "preview": "preview.png"
+}

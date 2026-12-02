@@ -1,0 +1,51 @@
+{
+  "author": "bsommers",
+  "contentId": "dca4bbeabf2f3a8de9f045a0915b8eeb5634f54e4fceaf047325dfdc6dbbb393",
+  "description": "Orange carrot with a leafy top (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
+  "files": [
+    {
+      "path": "carrot-good.glb",
+      "sha256": "bf3ca3c8153f1f91e566965b509c3ac38cbd2a3882a0488bf7be18be43e6b4cf",
+      "bytes": 129576
+    },
+    {
+      "path": "preview.png",
+      "sha256": "8fa0cb8668297b45c761e130ffd92c5ffe0bc1c5c844e4f578dbd9893972c1d4",
+      "bytes": 40036
+    }
+  ],
+  "format": "glb",
+  "hash": "4634f3fecc8f871169b7baba65cbdf35cda4d937c62aeecbc68aef45ed636b4d",
+  "id": "dumb-bunny.carrot-good",
+  "license": "CC0-1.0",
+  "licenseInfo": {
+    "spdx": "CC0-1.0",
+    "status": "needs-review"
+  },
+  "model": {
+    "format": "glb",
+    "materials": 2,
+    "rig": {
+      "bones": 0,
+      "skinned": false,
+      "type": "none"
+    },
+    "tris": 4712,
+    "verts": 2902
+  },
+  "name": "Good carrot",
+  "provenance": {
+    "source": "adventures-of-dumb-bunny tools/export-creatures.mjs"
+  },
+  "tags": [
+    "3d",
+    "cartoon",
+    "dumb-bunny",
+    "glb",
+    "pbr",
+    "prop"
+  ],
+  "type": "model",
+  "version": "1.0.0",
+  "preview": "preview.png"
+}
