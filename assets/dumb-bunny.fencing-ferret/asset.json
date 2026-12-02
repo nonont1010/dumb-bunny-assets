@@ -1,0 +1,58 @@
+{
+  "author": "bsommers",
+  "contentId": "1b9f5d9fb2a621ab9ff015c43b7d19ef639bca120d7f3932772f31c61cbef71d",
+  "description": "Perring Parkway Pete's fencing ferret with mask and foil (procedural three.js, static GLB; animate by pivoting named part groups)",
+  "files": [
+    {
+      "path": "fencing-ferret.glb",
+      "sha256": "38ca440d96ccd95e6b29299d6cea38a8480273ced60b93611204b95716bfd42c",
+      "bytes": 426800
+    },
+    {
+      "path": "preview.png",
+      "sha256": "c2c8283e5e511a21d1476cdbb506e435a8f5cd82da87d8492c839faf5af26a4a",
+      "bytes": 51865
+    }
+  ],
+  "format": "glb",
+  "hash": "88140bb9ed955ca5dad444f3b9660fbabdc9881ec75c471345d56bc6271e98f0",
+  "id": "dumb-bunny.fencing-ferret",
+  "license": "CC0-1.0",
+  "licenseInfo": {
+    "commercialUse": true,
+    "evidence": [
+      "Owner sign-off by bsommers in Claude Code session 2026-12-01"
+    ],
+    "redistribute": true,
+    "spdx": "CC0-1.0",
+    "status": "self-owned",
+    "verifiedAt": "2026-12-02",
+    "verifiedBy": "bsommers"
+  },
+  "model": {
+    "format": "glb",
+    "materials": 14,
+    "rig": {
+      "bones": 0,
+      "skinned": false,
+      "type": "none"
+    },
+    "tris": 15642,
+    "verts": 9535
+  },
+  "name": "Fencing Ferret",
+  "provenance": {
+    "source": "adventures-of-dumb-bunny tools/export-creatures.mjs"
+  },
+  "tags": [
+    "3d",
+    "cartoon",
+    "character",
+    "dumb-bunny",
+    "glb",
+    "pbr"
+  ],
+  "type": "model",
+  "version": "1.0.0",
+  "preview": "preview.png"
+}

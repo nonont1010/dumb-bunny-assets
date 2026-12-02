@@ -4,14 +4,14 @@
   "description": "Parkway Pete's thrown traffic cone (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
   "files": [
     {
-      "bytes": 28041,
       "path": "preview.png",
-      "sha256": "c1ded3bca7873d2f279221c4e303f79a86c035b01d2abe03f24bb1e33dad4f2c"
+      "sha256": "c1ded3bca7873d2f279221c4e303f79a86c035b01d2abe03f24bb1e33dad4f2c",
+      "bytes": 28041
     },
     {
-      "bytes": 11228,
       "path": "traffic-cone.glb",
-      "sha256": "a5102d72b0bced94511090c967a0b7e58dc65935d2411257cd31f6b779d037f0"
+      "sha256": "a5102d72b0bced94511090c967a0b7e58dc65935d2411257cd31f6b779d037f0",
+      "bytes": 11228
     }
   ],
   "format": "glb",

@@ -4,14 +4,14 @@
   "description": "Evil cartoon fox: orange fur sheen, white tail tip, amber eyes (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
   "files": [
     {
-      "bytes": 447552,
       "path": "fox.glb",
-      "sha256": "3d125d57c5fc62669e20e57787e71b50592b75c777b244d3a78d1dfca67d38c0"
+      "sha256": "3d125d57c5fc62669e20e57787e71b50592b75c777b244d3a78d1dfca67d38c0",
+      "bytes": 447552
     },
     {
-      "bytes": 37912,
       "path": "preview.png",
-      "sha256": "c1c2c71fba075d757567dade9ef3db05d95dfaa7e2e8db7659084b7d7b472633"
+      "sha256": "c1c2c71fba075d757567dade9ef3db05d95dfaa7e2e8db7659084b7d7b472633",
+      "bytes": 37912
     }
   ],
   "format": "glb",

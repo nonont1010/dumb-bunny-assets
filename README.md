@@ -1,6 +1,6 @@
 # dumb-bunny-assets
 
-The Adventures of Dumb Bunny: GLB models of Dumb Bunny, The Fox, Parkway Pete, Parring, carrots (good/radioactive/golden) and traffic cones
+The Adventures of Dumb Bunny: GLB models of Dumb Bunny, the big boss Perring Parkway Pete (rigged, animated), his Parkway Raccoons and Fencing Ferrets, The Fox, carrots (good/radioactive/golden) and traffic cones
 
 Reusable game assets in the game-factory asset-library format. Browse [INDEX.md](INDEX.md) (human, with previews)
 or read [INDEX.json](INDEX.json) (machine). License: CC0-1.0.

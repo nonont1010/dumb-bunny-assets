@@ -93,6 +93,29 @@
     },
     {
       "author": "bsommers",
+      "bytes": 478665,
+      "description": "Perring Parkway Pete's fencing ferret with mask and foil (procedural three.js, static GLB; animate by pivoting named part groups)",
+      "descriptor": "assets/dumb-bunny.fencing-ferret/asset.json",
+      "format": "glb",
+      "hash": "88140bb9ed955ca5dad444f3b9660fbabdc9881ec75c471345d56bc6271e98f0",
+      "id": "dumb-bunny.fencing-ferret",
+      "license": "CC0-1.0",
+      "licenseStatus": "self-owned",
+      "name": "Fencing Ferret",
+      "preview": "assets/dumb-bunny.fencing-ferret/preview.png",
+      "tags": [
+        "3d",
+        "cartoon",
+        "character",
+        "dumb-bunny",
+        "glb",
+        "pbr"
+      ],
+      "type": "model",
+      "version": "1.0.0"
+    },
+    {
+      "author": "bsommers",
       "bytes": 485464,
       "description": "Evil cartoon fox: orange fur sheen, white tail tip, amber eyes (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
       "descriptor": "assets/dumb-bunny.fox/asset.json",
@@ -116,16 +139,16 @@
     },
     {
       "author": "bsommers",
-      "bytes": 597253,
-      "description": "Chubby raccoon in a hi-vis vest with a bandit mask (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
-      "descriptor": "assets/dumb-bunny.parkway-pete/asset.json",
+      "bytes": 597257,
+      "description": "Perring Parkway Pete's raccoon goon in a hi-vis vest who throws traffic cones (procedural three.js, static GLB; animate by pivoting named part groups)",
+      "descriptor": "assets/dumb-bunny.parkway-raccoon/asset.json",
       "format": "glb",
-      "hash": "f24123e20f1d713e016203185b7505255b8b5118531907327b6e8e765e8ddfb4",
-      "id": "dumb-bunny.parkway-pete",
+      "hash": "6ec58d4ff7addd7682318e188c4a82741e08d519755497fa25e5d5ace975818c",
+      "id": "dumb-bunny.parkway-raccoon",
       "license": "CC0-1.0",
       "licenseStatus": "self-owned",
-      "name": "Parkway Pete",
-      "preview": "assets/dumb-bunny.parkway-pete/preview.png",
+      "name": "Parkway Raccoon",
+      "preview": "assets/dumb-bunny.parkway-raccoon/preview.png",
       "tags": [
         "3d",
         "cartoon",
@@ -139,23 +162,26 @@
     },
     {
       "author": "bsommers",
-      "bytes": 478657,
-      "description": "Fencing ferret with mask and foil (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
-      "descriptor": "assets/dumb-bunny.parring/asset.json",
+      "bytes": 4118427,
+      "description": "The big boss: feral red-eyed road-rage rat in scrap armour. Skinned rig with Walking, Running and Boxing_Practice clips; textures downsized to 1024 px (glb-shrink-textures) from the cheesemageddon model",
+      "descriptor": "assets/dumb-bunny.perring-parkway-pete/asset.json",
       "format": "glb",
-      "hash": "2ef9f3d642ca79adab33eaea7f48df1b731663050c32c806c71fad828440af48",
-      "id": "dumb-bunny.parring",
+      "hash": "6773639b20ab37104bf11998e703089a199626b43b8df9135d9e0d13ef9d52ad",
+      "id": "dumb-bunny.perring-parkway-pete",
       "license": "CC0-1.0",
       "licenseStatus": "self-owned",
-      "name": "Parring",
-      "preview": "assets/dumb-bunny.parring/preview.png",
+      "name": "Perring Parkway Pete",
+      "preview": "assets/dumb-bunny.perring-parkway-pete/preview.png",
       "tags": [
         "3d",
-        "cartoon",
+        "animated",
+        "boss",
         "character",
         "dumb-bunny",
         "glb",
-        "pbr"
+        "pbr",
+        "rigged",
+        "villain"
       ],
       "type": "model",
       "version": "1.0.0"
@@ -186,14 +212,14 @@
   ],
   "counts": {
     "byType": {
-      "model": 8
+      "model": 9
     },
-    "total": 8
+    "total": 9
   },
   "formatVersion": 1,
   "library": {
-    "description": "The Adventures of Dumb Bunny: GLB models of Dumb Bunny, The Fox, Parkway Pete, Parring, carrots (good/radioactive/golden) and traffic cones",
-    "hash": "41f5ad836e65c847224967e3d398ad65c8b24e58fbb0d35e6df3b42f201722dd",
+    "description": "The Adventures of Dumb Bunny: GLB models of Dumb Bunny, the big boss Perring Parkway Pete (rigged, animated), his Parkway Raccoons and Fencing Ferrets, The Fox, carrots (good/radioactive/golden) and traffic cones",
+    "hash": "fe1f823c1a3411b1eec49d4ed5df2d06190bf6087a0b8c5d86fb0a1af83900d3",
     "license": "CC0-1.0",
     "name": "dumb-bunny-assets",
     "tags": [],

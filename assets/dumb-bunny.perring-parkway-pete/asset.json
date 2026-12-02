@@ -1,0 +1,79 @@
+{
+  "author": "bsommers",
+  "contentId": "14d5797f65cbb852a1ac1ab4105c879277bec7aba98ac6200601fe1babcb34d8",
+  "description": "The big boss: feral red-eyed road-rage rat in scrap armour. Skinned rig with Walking, Running and Boxing_Practice clips; textures downsized to 1024 px (glb-shrink-textures) from the cheesemageddon model",
+  "files": [
+    {
+      "path": "perring-parkway-pete.glb",
+      "sha256": "d81908f992ff17ec69d518195e71ded3df1bdbc0a25351dde32eba4eeed22b97",
+      "bytes": 3986524
+    },
+    {
+      "path": "preview.png",
+      "sha256": "31532d9e3487fe42b58dec175d7e3ba85f57f2e95dfe0095cd259c17742e39e3",
+      "bytes": 131903
+    }
+  ],
+  "format": "glb",
+  "hash": "6773639b20ab37104bf11998e703089a199626b43b8df9135d9e0d13ef9d52ad",
+  "id": "dumb-bunny.perring-parkway-pete",
+  "license": "CC0-1.0",
+  "licenseInfo": {
+    "commercialUse": true,
+    "evidence": [
+      "Owner sign-off by bsommers in Claude Code session 2026-12-01"
+    ],
+    "redistribute": true,
+    "spdx": "CC0-1.0",
+    "status": "self-owned",
+    "verifiedAt": "2026-12-02",
+    "verifiedBy": "bsommers"
+  },
+  "model": {
+    "clips": [
+      {
+        "duration": 0.633,
+        "file": "perring-parkway-pete.glb",
+        "name": "Running"
+      },
+      {
+        "duration": 1.033,
+        "file": "perring-parkway-pete.glb",
+        "name": "Walking"
+      },
+      {
+        "duration": 6.833,
+        "file": "perring-parkway-pete.glb",
+        "name": "Boxing_Practice"
+      }
+    ],
+    "format": "glb",
+    "materials": 1,
+    "rig": {
+      "bones": 58,
+      "skeletonHash": "83733086d62c7f01bac1f182257a619ccfa602101da37db513f7f6adb9292426",
+      "skinned": true,
+      "type": "custom"
+    },
+    "tris": 9686,
+    "verts": 18556
+  },
+  "name": "Perring Parkway Pete",
+  "provenance": {
+    "source": "cheesemageddon/assets/models/perring_parkway_pete.glb via tools/3d/glb-shrink-textures.mjs"
+  },
+  "tags": [
+    "3d",
+    "animated",
+    "boss",
+    "character",
+    "dumb-bunny",
+    "glb",
+    "pbr",
+    "rigged",
+    "villain"
+  ],
+  "type": "model",
+  "version": "1.0.0",
+  "preview": "preview.png"
+}

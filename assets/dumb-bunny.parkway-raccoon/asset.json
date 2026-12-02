@@ -1,0 +1,58 @@
+{
+  "author": "bsommers",
+  "contentId": "74f21afaf6bc6acaae45fe7ff47cf76193bbf8ba689d3998e1c1fd0fa6dd7f7d",
+  "description": "Perring Parkway Pete's raccoon goon in a hi-vis vest who throws traffic cones (procedural three.js, static GLB; animate by pivoting named part groups)",
+  "files": [
+    {
+      "path": "parkway-raccoon.glb",
+      "sha256": "7efd24905a35adabcc825bec7307d5ca52166fb489a7803feb60e1ae0cd6d011",
+      "bytes": 536808
+    },
+    {
+      "path": "preview.png",
+      "sha256": "fea8523a11f3e32bb342a21f974dad07fc23453108eec8ddfeda0d0132920d80",
+      "bytes": 60449
+    }
+  ],
+  "format": "glb",
+  "hash": "6ec58d4ff7addd7682318e188c4a82741e08d519755497fa25e5d5ace975818c",
+  "id": "dumb-bunny.parkway-raccoon",
+  "license": "CC0-1.0",
+  "licenseInfo": {
+    "commercialUse": true,
+    "evidence": [
+      "Owner sign-off by bsommers in Claude Code session 2026-12-01"
+    ],
+    "redistribute": true,
+    "spdx": "CC0-1.0",
+    "status": "self-owned",
+    "verifiedAt": "2026-12-02",
+    "verifiedBy": "bsommers"
+  },
+  "model": {
+    "format": "glb",
+    "materials": 11,
+    "rig": {
+      "bones": 0,
+      "skinned": false,
+      "type": "none"
+    },
+    "tris": 19792,
+    "verts": 12037
+  },
+  "name": "Parkway Raccoon",
+  "provenance": {
+    "source": "adventures-of-dumb-bunny tools/export-creatures.mjs"
+  },
+  "tags": [
+    "3d",
+    "cartoon",
+    "character",
+    "dumb-bunny",
+    "glb",
+    "pbr"
+  ],
+  "type": "model",
+  "version": "1.0.0",
+  "preview": "preview.png"
+}

@@ -4,14 +4,14 @@
   "description": "Sickly green glowing carrot (emissive) (procedural three.js, static GLB export; animate by pivoting named part groups in src/render/creatures)",
   "files": [
     {
-      "bytes": 129740,
       "path": "carrot-radioactive.glb",
-      "sha256": "176362065a13324be483422508e00792c136b2a5274590bc6ab70e40de82dd25"
+      "sha256": "176362065a13324be483422508e00792c136b2a5274590bc6ab70e40de82dd25",
+      "bytes": 129740
     },
     {
-      "bytes": 35699,
       "path": "preview.png",
-      "sha256": "36837430b4089bc6848180ca66cb92abd016c00c0b625e1f85d97d52394cce60"
+      "sha256": "36837430b4089bc6848180ca66cb92abd016c00c0b625e1f85d97d52394cce60",
+      "bytes": 35699
     }
   ],
   "format": "glb",

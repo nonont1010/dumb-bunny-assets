@@ -4,14 +4,14 @@
   "description": "The hero: restored vintage rubber-face plush rabbit, 9 separate part meshes (arms, feet, ears, torso, hood, textured face), no rig",
   "files": [
     {
-      "bytes": 2476876,
       "path": "dumb-bunny.glb",
-      "sha256": "ebd8492adca3f57ff131f4ee4dcade8b0cc97629f0b7d757d66fac5177d42d4d"
+      "sha256": "ebd8492adca3f57ff131f4ee4dcade8b0cc97629f0b7d757d66fac5177d42d4d",
+      "bytes": 2476876
     },
     {
-      "bytes": 105280,
       "path": "preview.png",
-      "sha256": "1052b94212adb958be8137e7a17468b32bbcb22ec99ef1b94b659b3445986bdd"
+      "sha256": "1052b94212adb958be8137e7a17468b32bbcb22ec99ef1b94b659b3445986bdd",
+      "bytes": 105280
     }
   ],
   "format": "glb",
